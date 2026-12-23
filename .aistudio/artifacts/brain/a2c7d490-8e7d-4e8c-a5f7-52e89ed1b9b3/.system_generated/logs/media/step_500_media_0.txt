@@ -1,0 +1,932 @@
+MASTER PROMPT — ANCIENT MONUMENTS & LOST CIVILIZATION ARCHITECTURAL WONDERS
+Upgrade the existing game DESERT ARCHAEOLOGIST: LOST CIVILIZATIONS by adding enormous ancient monuments, historical landmarks, architectural wonders and forgotten civilization structures throughout the open desert.
+
+IMPORTANT: Do not restart the game or replace existing environments. Integrate these monuments into the current world, preserving existing gameplay, towns, digging, treasure collection, multiplayer and base-building systems.
+
+1. MASSIVE ANCIENT MONUMENTS
+Create at least 25 unique major monuments, including:
+
+Giant ancient desert pyramids.
+Multi-level step pyramids.
+Massive sandstone obelisks.
+Colossal stone statues.
+Ancient royal monuments.
+Giant carved stone gateways.
+Monumental temple complexes.
+Ancient royal tomb entrances.
+Enormous sandstone arches.
+Ancient amphitheatres.
+Lost civilization palaces.
+Giant circular observatories.
+Ancient astronomical towers.
+Monumental stone bridges.
+Giant underground temple entrances.
+Ancient water aqueducts.
+Massive carved mountain monuments.
+Ancient ceremonial staircases.
+Giant stone sphinx-like sculptures.
+Forgotten royal courtyards.
+Ancient libraries.
+Monumental clock or calendar structures.
+Colossal guardian statues.
+Giant ruined city gates.
+Hidden underground monument complexes.
+Each monument must have a unique architectural identity, silhouette, scale and history.
+
+2. EXTREMELY DETAILED TEXTURES
+Use realistic PBR materials throughout.
+
+Stone materials
+Weathered sandstone.
+Golden limestone.
+Dark volcanic stone.
+Ancient granite.
+Red sandstone.
+Carved marble.
+Rough natural rock.
+Aged clay bricks.
+Surface details
+Deep cracks.
+Erosion patterns.
+Broken corners.
+Chipped edges.
+Ancient inscriptions.
+Hand-carved symbols.
+Faded paintings.
+Sand accumulation.
+Moss in suitable damp areas.
+Water stains.
+Surface discoloration.
+Weathered decorative patterns.
+Visible construction joints.
+Use high-resolution 4K textures for major monuments where hardware allows, with optimized 2K and 1K alternatives.
+
+Every material must have appropriate normal, roughness, ambient occlusion and displacement details where supported.
+
+Do not use flat textures or simple repeated stone patterns.
+
+3. COLOSSAL ARCHITECTURAL DETAILS
+Make monuments feel genuinely massive.
+
+Include:
+
+Huge pillars.
+Detailed capitals.
+Giant doorways.
+Massive staircases.
+Carved columns.
+Stone balconies.
+Ancient balconies and terraces.
+Decorative walls.
+Carved ceilings.
+Huge statues.
+Stone reliefs.
+Intricate geometric patterns.
+Monumental doors.
+Broken pillars.
+Collapsed roofs.
+Large stone blocks.
+Decorative fountains.
+Ancient courtyards.
+Use realistic proportions and believable construction techniques.
+
+4. MONUMENT INTERIORS
+Monuments must not be empty decorative objects.
+
+Create explorable interiors containing:
+
+Giant halls.
+Royal chambers.
+Ancient libraries.
+Underground passages.
+Secret rooms.
+Storage chambers.
+Carved corridors.
+Stone staircases.
+Hidden courtyards.
+Ancient murals.
+Decorative ceilings.
+Ancient furniture.
+Stone statues.
+Historical inscriptions.
+Treasure chambers.
+Add realistic lighting, shadows, dust particles, environmental sounds and spatial audio.
+
+5. MONUMENT DAMAGE AND AGING
+Create different monument conditions:
+
+Fully preserved.
+Partially damaged.
+Weathered.
+Sand-covered.
+Abandoned.
+Partially buried.
+Collapsed.
+Overgrown.
+Ancient ruins.
+Some monuments should have missing sections, broken pillars, fallen statues and collapsed entrances.
+
+Make damage part of the actual geometry rather than relying only on texture decals.
+
+6. DISCOVERIES AND REWARDS
+Players should be able to explore monuments and discover:
+
+Rare coins.
+Ancient jewellery.
+Hidden valuables.
+Collectible statues.
+Rare gemstones.
+Ancient decorative objects.
+Historical manuscripts.
+Secret treasure chests.
+Valuable artifacts.
+Maintain the existing free-digging system: players can dig anywhere suitable in the desert, but monuments must not become mandatory marked excavation sites.
+
+Some monuments can contain puzzles, secret rooms and locked treasure chambers.
+
+7. UNIQUE CIVILIZATION STYLES
+Create distinct architectural styles for different lost civilizations.
+
+Examples:
+
+Golden Empire: enormous golden sandstone monuments.
+Crimson Kingdom: red stone temples and carved mountain structures.
+Emerald Civilization: water gardens, ancient aqueducts and monumental courtyards.
+Sun Kingdom: giant pyramids, obelisks and solar observatories.
+Forgotten Dynasty: mysterious underground architecture and enormous statues.
+Give each civilization unique symbols, materials, construction patterns, architecture and historical lore.
+
+8. ENVIRONMENTAL INTEGRATION
+Place monuments naturally throughout the world.
+
+Examples:
+
+Giant pyramids visible across distant dunes.
+Colossal statues beside ancient roads.
+Broken monuments in rocky canyons.
+Buried structures emerging from sand.
+Temples near abandoned settlements.
+Giant gates at mountain entrances.
+Ancient observatories on elevated terrain.
+Add surrounding environmental details:
+
+Dead bushes.
+Fallen palm branches.
+Broken statues.
+Sand-covered stones.
+Ancient pathways.
+Ruined walls.
+Scattered pottery.
+Weathered monuments.
+Desert wildlife.
+Windblown sand.
+9. LIGHTING AND CINEMATIC ATMOSPHERE
+Make monuments visually impressive at all times of day.
+
+Add:
+
+Golden sunrise lighting.
+Strong midday shadows.
+Orange sunset illumination.
+Moonlight.
+Starry night skies.
+Volumetric dust.
+Atmospheric fog.
+Sandstorm interactions.
+Interior torchlight.
+Natural light shafts through broken ceilings.
+Monuments should create dramatic silhouettes and recognizable landmarks.
+
+10. PERFORMANCE AND OPTIMIZATION
+Use LOD systems.
+Use occlusion culling.
+Stream large environments.
+Optimize collision meshes.
+Use instancing for repeated architectural details.
+Use baked lighting for suitable static structures.
+Keep detailed interiors separate where appropriate.
+Support PC and mobile quality settings.
+Avoid excessive draw calls and unnecessary geometry.
+11. FINAL ACCEPTANCE REQUIREMENTS
+Add at least 25 unique major monuments.
+Every monument has detailed realistic materials.
+Every monument has distinctive architecture.
+Large monuments are visible from appropriate distances.
+Interiors are explorable.
+Damaged structures have realistic geometry.
+Monuments integrate naturally with terrain.
+No floating or incorrectly scaled structures.
+All collisions and entrances work correctly.
+Monuments work in multiplayer.
+All graphics settings remain optimized.
+Existing game features remain functional.
+FINAL VISUAL TARGET: A breathtaking, realistic open-world desert filled with colossal ancient pyramids, monumental temples, enormous statues, forgotten palaces, mysterious gateways and beautifully weathered stone architecture. Every structure should feel like it has existed for thousands of years.
+
+
+
+
+MASTER PROMPT — COMPLETE GAME KEY BINDINGS & CONTROL SYSTEM
+Implement a complete, responsive control system for DESERT ARCHAEOLOGIST: LOST CIVILIZATIONS.
+
+Support keyboard, mouse, gamepad where available, and mobile touchscreen controls.
+
+1. PLAYER MOVEMENT
+Action
+Default key
+Move forward
+W
+Move backward
+S
+Move left
+A
+Move right
+D
+Sprint
+Left Shift
+Walk slowly
+Left Alt
+Jump
+Space
+Crouch
+Left Ctrl
+Toggle crouch
+C
+Interact / Open
+E
+Drop current item
+G
+Use equipped tool
+Left Mouse Button
+Secondary action / Inspect
+Right Mouse Button
+2. CAMERA CONTROLS
+Action
+Default control
+Look around
+Mouse movement
+Camera zoom in
+Mouse wheel up
+Camera zoom out
+Mouse wheel down
+Reset camera
+Home
+Switch first/third person
+V
+Release mouse / Pause
+Esc
+IMPORTANT:
+
+Mouse movement must rotate the camera automatically.
+No mouse click or button hold should be needed for looking around.
+Use pointer lock during gameplay.
+Unlock cursor when opening menus.
+Restore camera control when returning to gameplay.
+3. DIGGING AND TREASURE HUNTING
+Action
+Default key
+Equip shovel
+1
+Equip metal detector
+2
+Equip brush
+3
+Equip pickaxe
+4
+Equip other tool
+5
+Dig / Use equipped tool
+Left Mouse Button
+Inspect discovered item
+Right Mouse Button
+Collect item
+E
+Open backpack
+Tab
+Drop selected item
+G
+Toggle metal detector
+X
+Mouse movement must never trigger digging.
+
+4. INVENTORY AND MENUS
+Action
+Default key
+Backpack
+Tab
+Player character
+P
+World map
+M
+Journal / Discoveries
+J
+Quest list
+K
+Skills and upgrades
+U
+Building menu
+B
+Crafting menu
+C
+Vehicle inventory
+I
+Settings
+Esc
+Avoid conflicting key assignments. Use contextual actions when necessary.
+
+5. BASE BUILDING CONTROLS
+Action
+Default key
+Open building menu
+B
+Place building piece
+Left Mouse Button
+Cancel placement
+Right Mouse Button
+Rotate left
+Q
+Rotate right
+R
+Rotate vertically
+T
+Snap rotation
+Hold Shift
+Toggle grid snapping
+G
+Change snap angle
+Mouse wheel
+Move building height
+Page Up / Page Down
+Toggle free placement
+V
+Remove selected building piece
+Delete
+Confirm construction
+Enter
+Support triangular floors, square floors, walls, roofs, pillars, foundations, stairs and all other construction pieces.
+
+Make sure building controls do not conflict with ordinary movement or interaction.
+
+6. VEHICLE CONTROLS
+Action
+Default key
+Enter / Exit vehicle
+E
+Accelerate
+W
+Brake / Reverse
+S
+Steer left
+A
+Steer right
+D
+Handbrake
+Space
+Vehicle headlights
+L
+Vehicle horn
+H
+Change camera
+V
+Vehicle inventory
+I
+7. MULTIPLAYER CONTROLS
+Action
+Default key
+Multiplayer menu
+F1
+Text chat
+Enter
+Push-to-talk
+T
+Ping location
+Middle Mouse Button
+Show player list
+Tab
+Emote menu
+F2
+Toggle voice chat
+F3
+8. ADDITIONAL INTERACTIONS
+Action
+Default key
+Open doors
+E
+Talk to NPC
+E
+Open shop interface
+E
+Buy / Sell
+Left Mouse Button
+Read documents
+E
+Use workbench
+E
+Sleep
+E
+Drink water
+F
+Eat food
+F
+Use flashlight
+F
+Toggle map markers
+N
+Screenshot
+F12
+Use contextual interactions so the same key can perform the correct action based on what the player is looking at.
+
+9. CUSTOM KEY BINDINGS SETTINGS
+Create a dedicated Settings > Controls screen.
+
+Features:
+
+Rebind every supported action.
+Display current keyboard and mouse assignments.
+Detect duplicate bindings.
+Warn about conflicting controls.
+Reset individual controls.
+Reset all controls to defaults.
+Save custom configurations.
+Support separate keyboard and gamepad profiles.
+Mouse sensitivity slider.
+Camera smoothing slider.
+Invert Y-axis option.
+Toggle/hold sprint.
+Toggle/hold crouch.
+Adjustable interaction sensitivity.
+10. MOBILE CONTROLS
+Create a separate mobile control layout:
+
+Left virtual joystick for movement.
+Right side swipe area for camera movement.
+Jump button.
+Sprint button.
+Crouch button.
+Dig button.
+Interact button.
+Inventory button.
+Tool selection.
+Context-sensitive building rotation controls.
+Allow button resizing, repositioning, opacity adjustment and HUD customization.
+
+11. IMPORTANT INPUT PRIORITIES
+Menus must receive input instead of the player controller.
+Opening the backpack must disable movement input where appropriate.
+Opening the shop must unlock the cursor.
+Closing the shop must restore gameplay mouse control.
+Digging must only occur with deliberate tool input.
+Building placement must only occur when the player confirms placement.
+No accidental purchases from mouse movement.
+No duplicate actions from a single key press.
+Support key rebinding without breaking gameplay.
+12. FINAL TESTING
+Test every default key binding individually.
+
+Verify:
+
+All movement keys work.
+Camera follows mouse movement without clicking.
+Digging works only on deliberate input.
+Items can be collected.
+Backpack opens and closes.
+Shop interactions work.
+Vehicles respond correctly.
+Triangular building pieces rotate correctly.
+Multiplayer controls work.
+Custom key bindings save and load.
+PC and mobile controls work independently.
+Do not create decorative or non-functional controls. Every displayed binding must trigger its assigned action.
+
+
+
+MASTER PROMPT — COMPLETE HUD RESPONSIVE LAYOUT FIX
+Fix the existing HUD system in DESERT ARCHAEOLOGIST: LOST CIVILIZATIONS.
+
+The current HUD elements are extending beyond the screen edges, getting cut off, overlapping and appearing incorrectly positioned.
+
+Rebuild the HUD positioning and responsive layout system without removing existing gameplay features.
+
+1. SCREEN BOUNDARY FIX
+Every HUD element must remain completely inside the visible viewport.
+No text, icons, buttons, panels or indicators may extend outside the screen.
+Use responsive anchoring instead of fixed pixel positioning.
+Respect screen safe areas and display cutouts.
+Add consistent margins from every screen edge.
+Prevent HUD clipping at all aspect ratios.
+Recalculate positions when the window is resized.
+Do not allow HUD elements to disappear outside the screen.
+2. RESPONSIVE SCREEN SUPPORT
+Test and optimize for:
+
+1280 × 720
+1366 × 768
+1600 × 900
+1920 × 1080
+2560 × 1440
+3440 × 1440 ultrawide
+3840 × 2160 4K
+1920 × 1200
+Mobile portrait
+Mobile landscape
+Tablet screens
+Use proportional positioning, responsive containers and appropriate scaling.
+
+3. HUD ELEMENT POSITIONING
+Organize the HUD into fixed screen regions.
+
+TOP LEFT:
+
+Player status
+Health
+Stamina
+Hydration
+Temperature
+TOP CENTER:
+
+Location name
+Current objective
+Small notifications
+TOP RIGHT:
+
+Money
+Time
+Weather information
+BOTTOM LEFT:
+
+Equipped tool
+Tool durability
+Quick inventory
+BOTTOM CENTER:
+
+Interaction prompts
+Digging controls
+Contextual action instructions
+BOTTOM RIGHT:
+
+Minimap
+Compass
+Navigation indicators
+All elements must have correct spacing and must never overlap.
+
+4. RESPONSIVE SCALING
+Implement:
+
+Automatic HUD scaling.
+Minimum and maximum element sizes.
+Responsive font sizes.
+Flexible panel widths.
+Automatic text wrapping.
+Proper icon scaling.
+Dynamic spacing.
+Safe screen margins.
+Do not simply shrink the entire HUD until it becomes unreadable.
+
+5. MINIMAP FIX
+Keep the minimap completely inside the screen.
+Maintain a consistent margin from the right and bottom edges.
+Prevent it from covering interaction buttons.
+Scale it appropriately for smaller displays.
+Allow the player to resize the minimap.
+Keep its markers and compass readable.
+6. INVENTORY AND MENU FIX
+All menus must:
+
+Fit within the screen.
+Use scrollable content when necessary.
+Have visible close buttons.
+Maintain readable text.
+Avoid overflowing item descriptions.
+Adapt to different resolutions.
+Keep important buttons accessible.
+7. MOBILE HUD
+Create a separate mobile-responsive layout.
+
+Keep the movement joystick within reach.
+Keep camera swipe area unobstructed.
+Keep action buttons inside safe areas.
+Avoid placing controls beneath system navigation bars.
+Support portrait and landscape layouts.
+Allow button resizing and repositioning.
+Prevent buttons from overlapping one another.
+8. HUD CUSTOMIZATION
+Add Settings > HUD Customization.
+
+Allow players to:
+
+Change HUD scale.
+Adjust HUD opacity.
+Move supported HUD elements.
+Resize the minimap.
+Enable or disable individual HUD sections.
+Restore default layout.
+Save custom layouts.
+Prevent players from saving layouts that put essential controls outside the screen.
+
+9. TECHNICAL FIX
+Audit the existing HUD implementation.
+
+Check:
+
+Absolute positioning errors.
+Incorrect anchors.
+Fixed-width panels.
+Incorrect viewport calculations.
+Canvas scaling.
+Resolution scaling.
+UI parent container constraints.
+Overflow and clipping.
+Z-index and layering.
+Safe-area calculations.
+Incorrect aspect-ratio assumptions.
+Use the actual viewport dimensions and responsive layout constraints.
+
+10. FINAL ACCEPTANCE TEST
+No HUD element goes outside the screen.
+No icons or text are cut off.
+No overlapping HUD elements.
+All buttons remain clickable.
+The minimap stays inside the screen.
+Menus fit within the viewport.
+Resizing the game automatically rearranges the HUD.
+PC, ultrawide, 4K and mobile layouts work.
+Custom HUD settings save correctly.
+Existing gameplay controls remain functional.
+IMPORTANT: Fix the actual layout and anchoring logic. Do not just move individual HUD elements manually for one screen resolution. The solution must work dynamically across all supported screen sizes.
+
+
+
+MASTER PROMPT — COMPLETE PLAYER ECONOMY SYSTEM
+Implement a complete persistent economy in DESERT ARCHAEOLOGIST: LOST CIVILIZATIONS.
+
+CORE ECONOMY
+The player starts with $250.
+
+Players earn money by:
+
+Digging anywhere on suitable desert terrain.
+Finding buried collectibles.
+Collecting rare items.
+Selling discoveries to town merchants.
+Completing NPC contracts.
+Discovering special treasures.
+Trading items with other players.
+CURRENCY
+Create one main currency called Desert Coins ($).
+
+Display the player's balance in the HUD.
+
+Every transaction must update the balance immediately and save correctly.
+
+ITEM ECONOMY
+Give every collectible:
+
+Unique item ID.
+Base value.
+Rarity.
+Condition.
+Weight.
+Selling price.
+Item description.
+Market demand value.
+Use rarity categories:
+Common, Uncommon, Rare, Epic, Legendary and Mythical.
+
+Generate balanced loot probabilities and selling prices.
+
+SHOP SYSTEM
+Create physical shop buildings in towns.
+
+Shopkeepers must provide:
+
+Buy items.
+Sell equipment.
+Upgrade tools.
+Upgrade backpacks.
+Purchase vehicles.
+Buy construction materials.
+Repair equipment.
+The player must physically visit and interact with the shopkeeper.
+
+DYNAMIC MARKET
+Implement supply and demand.
+
+Common items should have relatively stable prices.
+Rare items should have higher prices.
+Oversupplying one merchant with identical items can temporarily lower its offer.
+Prices gradually recover.
+Different towns can have different market preferences.
+Special collectors can offer premium prices for specific items.
+Show the offered price before the player confirms a sale.
+
+ECONOMY PROGRESSION
+Create meaningful equipment upgrades:
+
+Shovels.
+Metal detectors.
+Backpacks.
+Vehicles.
+Storage.
+Base construction.
+Exploration equipment.
+Higher-quality equipment must provide actual gameplay improvements.
+
+MULTIPLAYER ECONOMY
+Every player has an independent money balance.
+Prevent duplicate sales.
+Validate transactions on the server.
+Prevent currency duplication.
+Add secure player-to-player trading.
+Synchronize purchases and inventory changes.
+SAVING
+Save:
+
+Player balance.
+Inventory.
+Item conditions.
+Purchases.
+Sales.
+Equipment upgrades.
+Shop transactions.
+Storage inventory.
+Trading history.
+BALANCING
+Ensure players cannot earn unlimited money from one repetitive action.
+
+Make rare discoveries rewarding but uncommon.
+
+Ensure every major purchase requires meaningful gameplay progression.
+
+Do not add pay-to-win purchases or artificial floating shops.
+
+All transactions, inventory changes and upgrades must be functional.
+
+
+
+FIX AND COMPLETELY UPGRADE THE MINIMAP AND WORLD MAP SYSTEM.
+
+The current minimap is too basic. Replace it with a detailed, attractive, useful navigation system that accurately represents the entire game world.
+
+IMPORTANT: Do not simply redesign the minimap visually. Implement the actual map data, player positioning, navigation, markers, terrain, locations and interactions. Preserve all existing game systems.
+
+1. Detailed minimap
+Display a detailed top-down map of the surrounding world, including:
+
+Sand dunes with visible dune shapes and elevation differences.
+Rocky terrain, cliffs, mountains and canyons.
+Oasis locations, water bodies and vegetation.
+Towns, buildings, streets, roads and bridges.
+Ancient monuments, temples, pyramids and ruins.
+Caves, entrances and underground locations.
+Camps, player bases and settlements.
+Vehicles and important NPC locations.
+Natural landmarks and points of interest.
+The map must use actual world coordinates and terrain data. Do not use a decorative, randomly generated map that does not match the playable world.
+
+2. Player position and direction
+Show the player's exact position.
+Use a clear player arrow that rotates with the player's actual facing direction.
+Show the direction of movement.
+Keep the player centred in the minimap by default.
+Allow north-up and player-direction-up modes.
+Update position smoothly in real time.
+Ensure map rotation matches the actual camera and player orientation.
+3. Detailed map icons
+Create attractive, recognisable icons for:
+
+Towns and shops.
+Treasure Buyer and other merchants.
+Oasis and water sources.
+Ancient monuments.
+Ruins and abandoned settlements.
+Caves and underground entrances.
+Roads and vehicle locations.
+Player base and camp.
+NPCs and quest characters.
+Teammates in multiplayer.
+Custom player markers.
+Discovered landmarks.
+Icons must be clear, appropriately sized and never cover the entire map.
+
+IMPORTANT: Do not display marked excavation sites. The player can dig anywhere on suitable desert terrain, as already designed.
+
+4. Navigation and waypoint system
+Allow players to:
+
+Click anywhere on the minimap or full map to place a waypoint.
+Set destinations by selecting locations.
+Remove or replace waypoints.
+Display distance to the destination.
+Show a directional waypoint indicator.
+Display a navigation route where possible.
+Update the route when the player moves.
+Show arrival notifications.
+Mark discovered locations as favourites.
+Routes should follow actual roads and accessible terrain where possible, rather than passing through mountains, buildings or blocked areas.
+
+5. Full-screen world map
+When the player presses M, open a large, detailed world map.
+
+Include:
+
+Zoom in and out.
+Smooth map dragging and panning.
+Searchable location names.
+Location categories and filters.
+Region names and boundaries.
+Roads, terrain and landmarks.
+Player position and heading.
+Waypoint placement and removal.
+A legend explaining all icons.
+A button to centre the map on the player.
+A button to return to the minimap.
+Make the map visually polished, with a professional adventure-game cartographic style.
+
+6. Fog of war and exploration
+Implement exploration-based map discovery:
+
+Unexplored regions appear covered by subtle fog.
+Explored regions gradually become visible.
+Previously explored areas remain visible.
+Important landmarks become recorded in the player's map journal.
+Discovering a town, oasis or monument updates the map.
+Exploration progress saves with the player's save slot.
+Do not hide locations that the player has already discovered.
+
+7. Town and shop navigation
+Show real town layouts with individual streets and important buildings.
+
+Use different icons for:
+
+Treasure Buyer.
+Equipment Store.
+Backpack Shop.
+Vehicle Garage.
+Building Supply Store.
+General Store.
+Rare Collector.
+Clicking a shop icon should display its name, category and discovery status. Selecting it should create a waypoint.
+
+8. Multiplayer map
+Display teammates with different coloured icons.
+Show teammate direction and approximate position.
+Allow players to share waypoints.
+Show shared team markers.
+Synchronise map discoveries where appropriate.
+Respect multiplayer privacy settings.
+9. Visual quality
+Make the map look like a premium open-world exploration game.
+
+Use:
+
+Detailed terrain shading.
+Sand-coloured desert regions.
+Darker rocky mountain areas.
+Green oasis areas.
+Clearly defined roads.
+Distinct town layouts.
+Beautiful region labels.
+Subtle elevation shading.
+High-quality location symbols.
+Smooth zoom transitions.
+Clean readable typography.
+Avoid excessive icons, clutter, bright colours and oversized labels.
+
+10. Responsive HUD
+The minimap must remain completely inside the screen.
+
+Support PC, ultrawide monitors and different resolutions.
+Support mobile portrait and landscape.
+Allow minimap resizing.
+Allow minimap position adjustment.
+Provide opacity and scale settings.
+Respect screen safe areas.
+Never overlap essential gameplay controls.
+Keep labels readable at different sizes.
+11. Technical implementation
+Use the same coordinate system as the actual game world.
+Generate map geometry from real terrain and world data.
+Synchronise player position continuously.
+Use level-of-detail rendering at different zoom levels.
+Load map sections efficiently.
+Keep the minimap performance-friendly.
+Avoid excessive update loops.
+Save discovered locations and custom markers.
+Ensure multiplayer markers are server-synchronised.
+Prevent map icons from appearing at incorrect coordinates.
+12. Final testing
+Test the minimap while:
+
+Walking and sprinting across dunes.
+Driving vehicles.
+Entering towns.
+Exploring oasis areas.
+Visiting monuments.
+Travelling between regions.
+Playing multiplayer.
+Resizing the game window.
+Switching between PC and mobile layouts.
+FINAL REQUIREMENT:
+
+The minimap must accurately represent the actual playable world. It must be detailed, useful, attractive and fully functional. The full-screen world map and minimap must share the same world data.
+
+Do not leave placeholder icons, fake roads, static player positions or non-functional buttons. Fix the existing minimap system rather than creating a disconnected decorative replacement.

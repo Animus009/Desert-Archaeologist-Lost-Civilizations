@@ -1,0 +1,41 @@
+Place your 41 original .mp3 sound files in this folder (public/audio/) using their exact filenames:
+
+- Ancient puzzle mechanism moving.mp3
+- Backpack opening and closing.mp3
+- Cave and temple atmospheric echoes.mp3
+- Clothing and backpack movement.mp3
+- Coins and gemstones clinking.mp3
+- desert night.mp3
+- Jumping and landing.mp3
+- Main exploration background music..mp3
+- main menu music.mp3
+- Metal detector scanning.mp3
+- Metal detector treasure signal.mp3
+- NPC Conversations.mp3
+- NPC Conversations 2.mp3
+- NPC Conversations 3.mp3
+- NPC Greetings.mp3
+- NPC Reactions.mp3
+- NPC Reactions 2.mp3
+- NPC Working.mp3
+- NPC Working 2.mp3
+- Player breathing during exertion.mp3
+- Quest completion and achievement notification.mp3
+- Rare artifact discovery sound.mp3
+- Selling an item and receiving money.mp3
+- Shopkeeper Greeting.mp3
+- Shopkeeper Greeting 2.mp3
+- Shopkeeper Greeting 3.mp3
+- Shopkeeper Greeting 4.mp3
+- Shopkeeper Greeting 5.mp3
+- Shopkeeper Greeting After Trade .mp3
+- Shopkeeper Greeting Anger When No Money.mp3
+- Shopkeeper Greeting When No Money .mp3
+- Shovel digging into sand.mp3
+- Shovel hitting stone.mp3
+- town ambiance.mp3
+- town sound 2.mp3
+- Walking on sand.mp3
+- wind.mp3
+- wind 2.mp3
+

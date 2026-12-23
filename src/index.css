@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sand-gold: #d8a64f;
+    --sand-light: #f5ecd9;
+    --sand-muted: #b8a382;
+    --obsidian: #14100c;
+    --obsidian-panel: rgba(20, 16, 12, 0.90);
+    --obsidian-border: rgba(216, 166, 79, 0.28);
+    --oasis-teal: #2ea89c;
+    --danger-crimson: #d94a38;
+    --storm-blue: #38bdf8;
+    --font-display: "Cinzel", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: var(--obsidian);
+    color: var(--sand-light);
+    touch-action: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbars inside modals only */
+.desert-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.desert-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+.desert-scroll::-webkit-scrollbar-thumb {
+  background: rgba(216, 166, 79, 0.35);
+  border-radius: 3px;
+}
+.desert-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(216, 166, 79, 0.6);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Desert Archaeologist – Lost Civilizations",
+  "description": "A massive multiplayer open-world first-person 3D desert archaeology, survival, base-building, farming, trading, and raid game across a 64 km x 64 km continent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
